@@ -88,6 +88,8 @@ html,body{background:var(--card)}body{font-weight:500}.t,h1,h2,.go,.big,#flash,.
 .sw{border-width:3px;border-color:var(--card);box-shadow:0 0 0 1px var(--line)}.sw[aria-pressed=true]{box-shadow:0 0 0 2px var(--ink)}#flash{color:#fff;text-shadow:0 2px 14px #000a}.plus{text-shadow:0 1px 8px #000a}.pm{border-radius:var(--r)}.car span{background:var(--soft);opacity:.7}.car span.on{background:var(--card);opacity:1}.cs[aria-pressed=true]{background:var(--main);color:var(--on)}.logo[aria-pressed=true]{background:var(--main);color:var(--on)}
 #ouv{background:var(--fond);color:var(--ink)}#ouv svg{width:min(64vw,330px)}.grand figure{border:1px solid var(--line)}
 
+.apl{margin:0 -16px;padding:3px 16px;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.fx{position:sticky;top:0;z-index:4;height:0;display:flex;justify-content:flex-end;margin-bottom:-12px}.fx button{width:44px;height:44px;margin:-4px -4px 0 0;border-radius:50%;background:var(--card);color:var(--ink);border:1px solid var(--line);display:grid;place-items:center;flex:none;box-shadow:0 3px 12px #0003}.fx svg{width:22px;height:22px}.fx+*{padding-right:54px}
 #dlg .go[data-g=atstop],#dlg .go[data-g=reseau]{background:none!important;color:var(--ink)!important;border:1px solid var(--ink)}
 .tra{font-size:14px;line-height:1.3}.tra b{color:var(--acct)}.deux{flex:none!important;display:grid;gap:6px}
 .sal button{flex:1;background:var(--soft);border-radius:var(--r);padding:6px 3px;display:grid;justify-items:center;font-size:13px;line-height:1.2;max-width:110px}.sal button:not(:disabled) small{color:var(--acct);text-decoration:underline}
