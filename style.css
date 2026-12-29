@@ -116,4 +116,7 @@ html,body{background:var(--card)}body{font-weight:500}.t,h1,h2,.go,.big,#flash,.
 .tros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.tros div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:10px 4px;display:grid;justify-items:center;gap:3px;text-align:center;color:var(--ink)}.tros small{font-size:13px;line-height:1.2}
 @media(max-height:700px){.men{gap:5px;margin-bottom:8px}.men button{min-height:44px;padding:4px 0 3px;gap:1px}.men svg{width:19px;height:19px}}
 .cfh{display:flex;justify-content:center;align-items:end;gap:18px}.cfh img{width:150px;border-radius:var(--r);border:1px solid var(--line)}.nt{font:var(--dw) 30px var(--disp),serif}
+
+#bol{display:block;width:min(100%,300px);aspect-ratio:600/380;margin:0 auto 10px;touch-action:none;cursor:pointer}
+.avap{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:4px}.avap>span{display:grid;justify-items:center;gap:2px}.avap .loupe{width:84px;height:84px}.avap small{font-size:14px}
  
