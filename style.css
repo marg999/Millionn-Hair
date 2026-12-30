@@ -119,4 +119,8 @@ html,body{background:var(--card)}body{font-weight:500}.t,h1,h2,.go,.big,#flash,.
 
 #bol{display:block;width:min(100%,300px);aspect-ratio:600/380;margin:0 auto 10px;touch-action:none;cursor:pointer}
 .avap{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:4px}.avap>span{display:grid;justify-items:center;gap:2px}.avap .loupe{width:84px;height:84px}.avap small{font-size:14px}
+
+.men{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.men button{min-height:64px;padding:10px 0 8px;font-size:15px;gap:4px}.men svg{width:27px;height:27px}
+@media(max-height:700px){.men button{min-height:56px;padding:7px 0 6px}.men svg{width:23px;height:23px}}
+.ongs{display:flex;gap:4px;background:var(--soft);border-radius:var(--r);padding:4px;overflow-x:auto;scrollbar-width:none;flex:none}.ongs::-webkit-scrollbar{display:none}.ongs button{flex:1 0 auto;min-height:40px;padding:0 12px;border-radius:var(--r);font-size:15px;font-weight:600;color:var(--ink);white-space:nowrap;position:relative}.ongs [aria-pressed=true]{background:var(--ink);color:var(--card)}.ongs i{position:absolute;top:6px;right:4px;width:7px;height:7px;border-radius:50%;background:var(--acct)}
  
