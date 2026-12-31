@@ -130,4 +130,6 @@ html,body{background:var(--card)}body{font-weight:500}.t,h1,h2,.go,.big,#flash,.
 
 .mgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.mgs button,.mini{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:6px;display:grid;justify-items:center;gap:4px;color:var(--ink);text-align:center;align-content:start}.mgs img{width:100%;border-radius:4px}.mgs small{font-size:13px;line-height:1.2}.mini b{font:var(--dw) 20px/1 var(--disp),serif;letter-spacing:.06em}
 .champ{border:1px solid var(--line);border-radius:var(--r);background:var(--card);color:var(--ink);padding:11px 13px;font:inherit;font-size:16px;width:100%}.dbt .pill{padding-inline:10px;white-space:nowrap}.dbt,.deuxb{display:flex;gap:6px}.deuxb{flex-direction:column;flex:none}button#jour{font-family:inherit;color:inherit;cursor:default}button#jour[data-g]{cursor:pointer}.mqh svg{flex:none;max-width:52%}
+
+#bas.serre{gap:5px}#bas.serre .row{gap:6px;padding-block:2px}#bas.serre .row .pill{padding:7px 11px;min-height:36px;font-size:14px}#bas.serre .tube{padding-block:2px}#bas.serre #act .pill{padding-inline:12px}.bol10{display:grid;place-items:center}.bol10 svg{width:min(260px,80%)}.pt10{display:inline-block;width:14px;height:14px;border-radius:50%;border:1px solid var(--line);margin-right:6px;vertical-align:-2px}.grt10{display:flex;flex-wrap:wrap;gap:8px}
  
